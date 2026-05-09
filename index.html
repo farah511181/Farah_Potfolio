@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Farah Naz — Full Stack Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Mono:wght@300;400;500&family=Instrument+Sans:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise"></div>
+<div id="cursor"></div>
+<div id="cursor-ring"></div>
+<canvas id="canvas-bg"></canvas>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="logo">F<span>N.</span></a>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#freelance">Freelance</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Open menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav">
+  <ul>
+    <li><a href="#about" class="mnav-link">About</a></li>
+    <li><a href="#skills" class="mnav-link">Skills</a></li>
+    <li><a href="#experience" class="mnav-link">Experience</a></li>
+    <li><a href="#projects" class="mnav-link">Projects</a></li>
+    <li><a href="#contact" class="mnav-link">Contact</a></li>
+  </ul>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <p class="hero-tag">Available for opportunities</p>
+    <h1 class="hero-name">
+      Farah<span>Naz</span>
+    </h1>
+    <p class="hero-role">
+      <em>Full Stack Developer</em> specializing in the MERN stack —
+      crafting responsive, scalable web applications with modern UI design and clean backend architecture.
+    </p>
+    <div class="hero-cta">
+      <a href="#projects" class="btn-primary">View My Work</a>
+      <a href="#contact" class="btn-ghost">Get In Touch</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">5+</div>
+        <div class="stat-label">Projects Built</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">6mo</div>
+        <div class="stat-label">Internship</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">3+</div>
+        <div class="stat-label">Certifications</div>
+      </div>
+    </div>
+  </div>
+  <div class="scroll-hint">
+    <div class="scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-wrap">
+
+    <!-- Top tag -->
+    <p class="section-tag reveal">Who I Am</p>
+
+    <!-- Main grid: left text | right visual -->
+    <div class="about-grid">
+
+      <!-- LEFT -->
+      <div class="about-left">
+        <h2 class="section-title reveal">Building the web,<br><span class="about-title-grad">one layer at a time.</span></h2>
+
+        <!-- Intro paragraph -->
+        <div class="about-text reveal">
+          <p>I'm a <strong>Computer Science Engineer</strong> passionate about building full-stack web applications that are technically solid and visually compelling. I specialize in the <strong>MERN stack</strong> — MongoDB, Express.js, React.js, and Node.js.</p>
+          <p>During my internship at <strong>The Omnijobs</strong>, I shipped production-level features — JWT auth, role-based access control, advanced search, and file upload workflows — maintaining <strong>100% uptime</strong> on Render deployments.</p>
+        </div>
+
+        <!-- Key stat pills -->
+        <div class="about-pills reveal">
+          <div class="about-pill">
+            <span class="pill-num">6</span>
+            <span class="pill-label">Months<br>Experience</span>
+          </div>
+          <div class="about-pill">
+            <span class="pill-num">5+</span>
+            <span class="pill-label">Projects<br>Delivered</span>
+          </div>
+          <div class="about-pill">
+            <span class="pill-num">3</span>
+            <span class="pill-label">Industry<br>Certifications</span>
+          </div>
+          <div class="about-pill">
+            <span class="pill-num">∞</span>
+            <span class="pill-label">Passion for<br>Clean Code</span>
+          </div>
+        </div>
+
+        <!-- Quick info row -->
+        <div class="about-info-row reveal">
+          <div class="about-info-item">
+            <span class="info-label">Location</span>
+            <span class="info-val">Delhi NCR, India</span>
+          </div>
+          <div class="about-info-item">
+            <span class="info-label">Degree</span>
+            <span class="info-val">B.Tech CSE · 2025</span>
+          </div>
+          <div class="about-info-item">
+            <span class="info-label">Status</span>
+            <span class="info-val available-badge"><span class="avail-dot"></span>Open to Work</span>
+          </div>
+          <div class="about-info-item">
+            <span class="info-label">Focus</span>
+            <span class="info-val">Full Stack · MERN</span>
+          </div>
+        </div>
+
+        <!-- Contact links -->
+        <div class="about-contact-row reveal">
+          <a href="mailto:farah.naz6306@gmail.com" class="about-clink">
+            <span class="acl-icon">@</span>
+            <span>farah.naz6306@gmail.com</span>
+          </a>
+          <a href="tel:+916306829893" class="about-clink">
+            <span class="acl-icon">☎</span>
+            <span>+91 63068 29893</span>
+          </a>
+          <a href="https://linkedin.com/in/LinkedIn_Farah" target="_blank" class="about-clink">
+            <span class="acl-icon">in</span>
+            <span>LinkedIn_Farah</span>
+          </a>
+          <a href="https://github.com/GitHub_Farah" target="_blank" class="about-clink">
+            <span class="acl-icon">&lt;/&gt;</span>
+            <span>GitHub_Farah</span>
+          </a>
+        </div>
+
+        <!-- CTA buttons -->
+        <div class="about-cta reveal">
+          <a href="#projects" class="btn-primary">View Projects →</a>
+          <a href="#freelance" class="btn-ghost">Hire Me →</a>
+        </div>
+      </div>
+
+      <!-- RIGHT VISUAL -->
+      <div class="about-right reveal">
+
+        <!-- Profile card -->
+        <div class="abt-profile-card">
+          <!-- Animated ring bg -->
+          <div class="abt-ring r1"></div>
+          <div class="abt-ring r2"></div>
+          <div class="abt-ring r3"></div>
+
+          <!-- Avatar -->
+          <div class="abt-avatar">
+            <span>FN</span>
+            <div class="abt-avatar-glow"></div>
+          </div>
+          <h3 class="abt-name">Farah Naz</h3>
+          <p class="abt-role">Full Stack Developer · MERN</p>
+
+          <!-- Tech stack row inside card -->
+          <div class="abt-stack-row">
+            <span class="abt-stack-tag">React</span>
+            <span class="abt-stack-tag">Node.js</span>
+            <span class="abt-stack-tag">MongoDB</span>
+            <span class="abt-stack-tag">Express</span>
+          </div>
+
+          <!-- Mini metrics inside card -->
+          <div class="abt-card-metrics">
+            <div class="abt-metric">
+              <div class="abt-metric-num">30%</div>
+              <div class="abt-metric-label">↓ Login<br>Errors</div>
+            </div>
+            <div class="abt-metric-divider"></div>
+            <div class="abt-metric">
+              <div class="abt-metric-num">40%</div>
+              <div class="abt-metric-label">↑ File Handle<br>Efficiency</div>
+            </div>
+            <div class="abt-metric-divider"></div>
+            <div class="abt-metric">
+              <div class="abt-metric-num">100%</div>
+              <div class="abt-metric-label">Uptime on<br>Render</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Education & location floating cards -->
+        <div class="abt-float-cards">
+          <div class="abt-float-card">
+            <div class="abt-float-icon">🎓</div>
+            <div>
+              <div class="abt-float-title">B.Tech CSE</div>
+              <div class="abt-float-sub">IET · Sitapur, UP · 2025</div>
+            </div>
+          </div>
+          <div class="abt-float-card cyan-border">
+            <div class="abt-float-icon">💼</div>
+            <div>
+              <div class="abt-float-title">The Omnijobs</div>
+              <div class="abt-float-sub">Intern · Aug 2025 – Jan 2026</div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="section-wrap">
+    <p class="section-tag reveal">What I Use</p>
+    <h2 class="section-title reveal">Technical Arsenal</h2>
+    <div class="skills-grid">
+      <div class="skill-card reveal">
+        <div class="skill-card-icon">[01]</div>
+        <div class="skill-card-title">Frontend</div>
+        <div class="skill-tags">
+          <span class="tag">React.js</span>
+          <span class="tag">Redux Toolkit</span>
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Tailwind CSS</span>
+          <span class="tag">Flexbox</span>
+          <span class="tag">CSS Grid</span>
+          <span class="tag">GSAP</span>
+        </div>
+        <div class="skill-card-num">01</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-icon">[02]</div>
+        <div class="skill-card-title">Backend</div>
+        <div class="skill-tags">
+          <span class="tag">Node.js</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">JWT Auth</span>
+          <span class="tag">RBAC</span>
+          <span class="tag">REST APIs</span>
+          <span class="tag">Multer</span>
+          <span class="tag">Cloudinary</span>
+        </div>
+        <div class="skill-card-num">02</div>
+      </div>
+      <div class="skill-card reveal">
+        <div class="skill-card-icon">[03]</div>
+        <div class="skill-card-title">Database & Tools</div>
+        <div class="skill-tags">
+          <span class="tag">MongoDB</span>
+          <span class="tag">Schema Design</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">Postman</span>
+          <span class="tag">Netlify</span>
+          <span class="tag">Render</span>
+          <span class="tag">Agile</span>
+        </div>
+        <div class="skill-card-num">03</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-wrap">
+    <p class="section-tag reveal">Work History</p>
+    <h2 class="section-title reveal">Experience</h2>
+    <div class="exp-item reveal active-exp">
+      <div class="exp-date">Aug 2025 — Jan 2026</div>
+      <div class="exp-body">
+        <span class="exp-badge">Internship</span>
+        <h3>Full Stack Development Intern</h3>
+        <p class="company">The Omnijobs · Remote</p>
+        <ul>
+          <li>Implemented <strong>JWT authentication & role-based access control</strong>, reducing unauthorized login attempts by 30%</li>
+          <li>Integrated <strong>Multer + Cloudinary</strong> for resume uploads, improving file handling and cutting manual errors by 40%</li>
+          <li>Built advanced <strong>job filtering & search with Redux Toolkit</strong>, enhancing search speed and accuracy by 25%</li>
+          <li>Developed custom <strong>Forgot Password workflow</strong>, lowering password reset requests by 20%</li>
+          <li>Enhanced <strong>UI/UX</strong> with responsive layouts and interactive job cards, boosting user engagement</li>
+          <li>Deployed on <strong>Render</strong> with 100% uptime; API testing via Postman and collaboration via GitHub</li>
+        </ul>
+      </div>
+    </div>
+    <div class="exp-item reveal">
+      <div class="exp-date">2021 — 2025</div>
+      <div class="exp-body">
+        <span class="exp-badge">Education</span>
+        <h3>B.Tech — Computer Science & Engineering</h3>
+        <p class="company">Institute of Engineering and Technology · Sitapur, UP</p>
+        <ul>
+          <li>Graduated with comprehensive knowledge in <strong>data structures, algorithms, and software engineering</strong></li>
+          <li>Built multiple full-stack projects applying MERN stack in real-world scenarios</li>
+          <li>Earned industry certifications in full-stack development alongside academic coursework</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="section-wrap">
+    <p class="section-tag reveal">What I've Built</p>
+    <h2 class="section-title reveal">Featured Projects</h2>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <div class="project-num">01</div>
+        <h3>Job Portal — The Omnijobs</h3>
+        <p>Production-level job portal with full authentication, role-based dashboards for candidates and recruiters, advanced search, and resume upload with Cloudinary integration.</p>
+        <div class="project-tech">
+          <span class="tag">React.js</span>
+          <span class="tag">Redux Toolkit</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">Express.js</span>
+          <span class="tag">MongoDB</span>
+          <span class="tag">JWT</span>
+          <span class="tag">Cloudinary</span>
+        </div>
+        <a href="#" target="_blank" class="project-link">View on GitHub</a>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-num">02</div>
+        <h3>Sundown Studio Clone</h3>
+        <p>Pixel-perfect recreation of the award-winning Sundown Studio portfolio website, featuring GSAP animations, scroll-trigger effects, parallax transitions, and full mobile responsiveness.</p>
+        <div class="project-tech">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">GSAP</span>
+          <span class="tag">ScrollTrigger</span>
+        </div>
+        <a href="#" target="_blank" class="project-link">View Demo</a>
+      </div>
+      <div class="project-card reveal">
+        <div class="project-num">03</div>
+        <h3>Amazon UI Clone</h3>
+        <p>High-fidelity frontend replica of Amazon's layout with responsive design, semantic HTML, and clean CSS architecture using Flexbox and CSS Grid for consistent cross-device experience.</p>
+        <div class="project-tech">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">Flexbox</span>
+          <span class="tag">CSS Grid</span>
+          <span class="tag">Media Queries</span>
+        </div>
+        <a href="#" target="_blank" class="project-link">View on GitHub</a>
+      </div>
+      <div class="project-card reveal upcoming">
+        <div class="project-num">+</div>
+        <h3>More Coming Soon</h3>
+        <p>Currently building new projects exploring advanced React patterns, API integrations, and full-stack features. Follow my GitHub for updates.</p>
+        <div class="project-tech">
+          <span class="tag">React.js</span>
+          <span class="tag">Node.js</span>
+          <span class="tag">MongoDB</span>
+        </div>
+        <a href="#" target="_blank" class="project-link blue-link">Follow on GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certs">
+  <div class="section-wrap">
+    <p class="section-tag reveal">Credentials</p>
+    <h2 class="section-title reveal">Certifications</h2>
+    <div class="certs-list">
+      <div class="cert-item reveal">
+        <div class="cert-icon">01</div>
+        <div class="cert-body">
+          <h4>Certified MERN Stack Developer</h4>
+          <p>Console · Full-stack proficiency in MongoDB, Express.js, React.js, and Node.js</p>
+        </div>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-icon">02</div>
+        <div class="cert-body">
+          <h4>Build a Portfolio Website with HTML, CSS, and JavaScript</h4>
+          <p>Coursera · Front-end development, responsive design, and interactive UI</p>
+        </div>
+      </div>
+      <div class="cert-item reveal">
+        <div class="cert-icon">03</div>
+        <div class="cert-body">
+          <h4>Learn to Code with AI</h4>
+          <p>Scrimba · Programming fundamentals with AI-assisted coding techniques</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FREELANCE -->
+<section id="freelance">
+  <div class="section-wrap">
+
+    <!-- Available banner -->
+    <div class="fl-available reveal">
+      <span class="fl-dot"></span>
+      <span>Available for Freelance Projects</span>
+      <span class="fl-badge">Open to Work</span>
+    </div>
+
+    <p class="section-tag reveal">Hire Me</p>
+    <h2 class="section-title reveal">Freelance <span class="grad-text">Services</span></h2>
+
+    <!-- Why Hire Me -->
+    <div class="fl-why reveal">
+      <div class="fl-why-card">
+        <div class="fl-why-icon">⚡</div>
+        <h4>Fast Delivery</h4>
+        <p>Clean, production-ready code delivered on time. No delays, no excuses.</p>
+      </div>
+      <div class="fl-why-card">
+        <div class="fl-why-icon">📱</div>
+        <h4>Fully Responsive</h4>
+        <p>Every project works flawlessly on mobile, tablet, and desktop screens.</p>
+      </div>
+      <div class="fl-why-card">
+        <div class="fl-why-icon">🔒</div>
+        <h4>Secure & Scalable</h4>
+        <p>JWT auth, RBAC, and best practices baked in from day one.</p>
+      </div>
+      <div class="fl-why-card">
+        <div class="fl-why-icon">🔄</div>
+        <h4>Free Revisions</h4>
+        <p>Satisfaction guaranteed. I iterate until you're 100% happy with the result.</p>
+      </div>
+    </div>
+
+    <!-- Services -->
+    <h3 class="fl-sub-title reveal">What I Build</h3>
+    <div class="fl-services reveal">
+      <div class="fl-service-item">
+        <span class="fl-s-num">01</span>
+        <div>
+          <h4>Frontend Development</h4>
+          <p>React.js, Tailwind CSS, GSAP animations, responsive UI — pixel-perfect interfaces from your Figma or idea.</p>
+          <div class="fl-tech-row">
+            <span class="tag">React.js</span><span class="tag">Tailwind CSS</span><span class="tag">GSAP</span><span class="tag">Redux</span>
+          </div>
+        </div>
+      </div>
+      <div class="fl-service-item">
+        <span class="fl-s-num">02</span>
+        <div>
+          <h4>Full Stack MERN App</h4>
+          <p>Complete web applications with Node.js + Express backend, MongoDB database, REST APIs, and JWT authentication.</p>
+          <div class="fl-tech-row">
+            <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span><span class="tag">JWT</span>
+          </div>
+        </div>
+      </div>
+      <div class="fl-service-item">
+        <span class="fl-s-num">03</span>
+        <div>
+          <h4>Portfolio / Landing Page</h4>
+          <p>Professional, animated portfolio websites and business landing pages that make a strong first impression.</p>
+          <div class="fl-tech-row">
+            <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span><span class="tag">WebGL</span>
+          </div>
+        </div>
+      </div>
+      <div class="fl-service-item">
+        <span class="fl-s-num">04</span>
+        <div>
+          <h4>API Integration</h4>
+          <p>Connect your app to third-party services — Cloudinary, payment gateways, maps, social logins, and more.</p>
+          <div class="fl-tech-row">
+            <span class="tag">REST API</span><span class="tag">Postman</span><span class="tag">Cloudinary</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pricing Packages -->
+    <h3 class="fl-sub-title reveal">Packages</h3>
+    <div class="fl-pricing reveal">
+
+      <div class="fl-plan">
+        <div class="fl-plan-header">
+          <span class="fl-plan-label">Starter</span>
+          <div class="fl-plan-price">₹5,000<span>/project</span></div>
+          <p class="fl-plan-desc">Perfect for landing pages & portfolio sites</p>
+        </div>
+        <ul class="fl-plan-features">
+          <li>✓ Static / Single-page website</li>
+          <li>✓ Responsive design (mobile + desktop)</li>
+          <li>✓ Up to 5 sections</li>
+          <li>✓ Contact form integration</li>
+          <li>✓ 2 revisions</li>
+          <li>✓ Delivered in 5–7 days</li>
+        </ul>
+        <a href="mailto:farah.naz6306@gmail.com?subject=Freelance%20Enquiry%20-%20Starter%20Package" class="fl-plan-btn">Get Started →</a>
+      </div>
+
+      <div class="fl-plan featured">
+        <div class="fl-plan-popular">Most Popular</div>
+        <div class="fl-plan-header">
+          <span class="fl-plan-label">Standard</span>
+          <div class="fl-plan-price">₹12,000<span>/project</span></div>
+          <p class="fl-plan-desc">Full React frontend with backend & database</p>
+        </div>
+        <ul class="fl-plan-features">
+          <li>✓ React.js frontend (SPA)</li>
+          <li>✓ Node.js + Express backend</li>
+          <li>✓ MongoDB database</li>
+          <li>✓ User authentication (JWT)</li>
+          <li>✓ REST API development</li>
+          <li>✓ 3 revisions</li>
+          <li>✓ Delivered in 10–14 days</li>
+        </ul>
+        <a href="mailto:farah.naz6306@gmail.com?subject=Freelance%20Enquiry%20-%20Standard%20Package" class="fl-plan-btn primary">Hire Me →</a>
+      </div>
+
+      <div class="fl-plan">
+        <div class="fl-plan-header">
+          <span class="fl-plan-label">Premium</span>
+          <div class="fl-plan-price">₹25,000<span>/project</span></div>
+          <p class="fl-plan-desc">Complete custom MERN app with all features</p>
+        </div>
+        <ul class="fl-plan-features">
+          <li>✓ Everything in Standard</li>
+          <li>✓ Role-based access control</li>
+          <li>✓ File upload (Cloudinary)</li>
+          <li>✓ Admin dashboard</li>
+          <li>✓ Deployment (Netlify + Render)</li>
+          <li>✓ Unlimited revisions</li>
+          <li>✓ 30-day post-launch support</li>
+        </ul>
+        <a href="mailto:farah.naz6306@gmail.com?subject=Freelance%20Enquiry%20-%20Premium%20Package" class="fl-plan-btn">Let's Talk →</a>
+      </div>
+
+    </div>
+
+    <!-- CTA Strip -->
+    <div class="fl-cta-strip reveal">
+      <div>
+        <h3>Have a custom project in mind?</h3>
+        <p>Let's discuss your requirements and build something amazing together.</p>
+      </div>
+      <a href="mailto:farah.naz6306@gmail.com?subject=Custom%20Project%20Enquiry" class="btn-primary">Send Me a Brief →</a>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="section-wrap">
+    <div class="contact-wrap">
+      <div>
+        <p class="section-tag reveal">Let's Connect</p>
+        <h2 class="contact-tagline reveal">Ready to build<br><span>something great?</span></h2>
+        <p class="contact-desc reveal">I'm actively looking for entry-level Full Stack / MERN Developer opportunities. Whether you have a role in mind or just want to say hello — my inbox is always open.</p>
+        <div class="contact-links reveal">
+          <a class="clink" href="mailto:farah.naz6306@gmail.com">
+            <span class="clink-icon">@</span>
+            <span class="clink-text">farah.naz6306@gmail.com</span>
+            <span class="clink-arr">→</span>
+          </a>
+          <a class="clink" href="https://linkedin.com/in/LinkedIn_Farah" target="_blank">
+            <span class="clink-icon">in</span>
+            <span class="clink-text">LinkedIn — LinkedIn_Farah</span>
+            <span class="clink-arr">→</span>
+          </a>
+          <a class="clink" href="https://github.com/GitHub_Farah" target="_blank">
+            <span class="clink-icon">&lt;/&gt;</span>
+            <span class="clink-text">GitHub — GitHub_Farah</span>
+            <span class="clink-arr">→</span>
+          </a>
+          <a class="clink" href="tel:+916306829893">
+            <span class="clink-icon">☎</span>
+            <span class="clink-text">+91 63068 29893</span>
+            <span class="clink-arr">→</span>
+          </a>
+        </div>
+      </div>
+      <div class="contact-visual reveal">
+        <div class="contact-orb">
+          <div class="orb-center">
+            <span>Farah Naz</span>
+            <p>Delhi NCR · India</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2025 <span>Farah Naz</span> · Full Stack Developer</p>
+  <p>Built with <span>♡</span> · MERN Stack</p>
+</footer>
+
+
+<script src="webgl-bg.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
